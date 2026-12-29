@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Схема зала — редактируемая</title>
+  <style>
+    :root { --ink: #1a1a1a; --muted: #5a5a5a; --line: #ddd; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: var(--ink);
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 24px 8px;
+    }
+    h1 { font-size: 22px; margin: 0 0 6px; }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+    .actions a, .actions button {
+      appearance: none;
+      border: 1px solid var(--ink);
+      background: #fff;
+      color: var(--ink);
+      padding: 8px 12px;
+      font-size: 13px;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .actions a:hover, .actions button:hover { background: #111; color: #fff; }
+    .canvas {
+      max-width: 960px;
+      margin: 0 auto 40px;
+      padding: 0 12px;
+      background: #fff;
+    }
+    .canvas object, .canvas img { width: 100%; height: auto; display: block; background: #fff; }
+    kbd { font-size: 12px; border: 1px solid #ccc; padding: 1px 5px; border-radius: 3px; }
+    @media print {
+      header .actions { display: none; }
+      header p { display: none; }
+      header { padding-bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Схема зала</h1>
+    <p>
+      Зачёркнутые на фото столы сняты. Белый фон.
+      Основной файл для правок — <strong>schema-zala.svg</strong>
+      (Figma, Illustrator, Inkscape, браузер). Каждый стол — отдельная группа
+      <kbd>table-9</kbd> … <kbd>table-18</kbd>.
+    </p>
+    <div class="actions">
+      <a href="schema-zala.svg" download>Скачать SVG</a>
+      <a href="schema-zala.png" download>Скачать PNG</a>
+      <button type="button" onclick="window.print()">Печать / PDF</button>
+    </div>
+  </header>
+  <div class="canvas">
+    <img src="schema-zala.svg" alt="Схема зала без зачёркнутых столов">
+  </div>
+</body>
+</html>
