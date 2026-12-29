@@ -1,168 +1,172 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1360" width="900" height="1360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1420" width="1000" height="1420">
   <!--
-    Схема зала. Редактируемый вектор (Figma / Illustrator / Inkscape / браузер).
-    Каждый стол — группа <g id="table-N">, её можно двигать через transform="translate(x,y)".
-    Зачёркнутые на фото столы удалены (верхние столы у бара и тройка у танцпола, в т.ч. стол 10).
+    Схема зала по рукописной расстановке.
+    Редактировать в Figma / Illustrator / Inkscape: каждый стол — группа id="table-N".
+    Двигать: transform="translate(x,y)" на группе стола.
   -->
   <defs>
     <style type="text/css"><![CDATA[
       .bg { fill: #ffffff; }
-      .room { fill: #ffffff; stroke: #1a1a1a; stroke-width: 2.4; }
+      .room { fill: #ffffff; stroke: #1a1a1a; stroke-width: 2.5; }
       .zone { stroke: #1a1a1a; stroke-width: 2; }
-      .vip { fill: #f3efe8; }
-      .bar { fill: #e8e2d8; }
-      .dance { fill: #f6f3ee; }
-      .stage { fill: #ece7de; }
-      .floor2 { fill: #faf8f4; stroke: #1a1a1a; stroke-width: 1.8; stroke-dasharray: 8 5; }
-      .tbl { fill: #ffffff; stroke: #1a1a1a; stroke-width: 1.8; }
+      .vip { fill: #f4efe6; }
+      .bar { fill: #e6d9cb; stroke: #1a1a1a; stroke-width: 2; }
+      .dining { fill: #fbfaf7; stroke: #1a1a1a; stroke-width: 2; }
+      .alcove { fill: #f7f3ec; stroke: #1a1a1a; stroke-width: 2; }
+      .dance { fill: #f6f2ea; }
+      .stage { fill: #ebe4d6; }
+      .tbl { fill: #ffffff; stroke: #1a1a1a; stroke-width: 1.9; }
       .seat { fill: #ffffff; stroke: #1a1a1a; stroke-width: 1.5; }
-      .title { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #111; text-anchor: middle; }
-      .sub { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #555; text-anchor: middle; }
-      .zl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #111; text-anchor: middle; }
-      .zs { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; fill: #333; text-anchor: middle; }
-      .tn { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111; text-anchor: middle; }
+      .wall { fill: none; stroke: #1a1a1a; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+      .title { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 28px; font-weight: 700; fill: #111; text-anchor: middle; }
+      .sub { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #666; text-anchor: middle; }
+      .zl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #111; text-anchor: middle; }
+      .zs { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #333; text-anchor: middle; }
+      .tn { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #111; text-anchor: middle; }
       .sn { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #111; text-anchor: middle; }
-      .note { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #333; }
+      .note { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #222; }
       .muted { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; fill: #666; }
-      .div { stroke: #888; stroke-width: 1.6; }
+      .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10px; fill: #555; text-anchor: middle; }
     ]]></style>
   </defs>
 
-  <rect class="bg" x="0" y="0" width="900" height="1360"/>
+  <rect class="bg" x="0" y="0" width="1000" height="1420"/>
+  <text class="title" x="500" y="36">Схема зала</text>
+  <text class="sub" x="500" y="54">по рукописной расстановке · белый фон · вектор SVG</text>
 
-  <text class="title" x="450" y="32">Схема зала</text>
-  <text class="sub" x="450" y="50">Зачёркнутые столы сняты · белый фон · вектор SVG</text>
-
-  <!-- Комната -->
-  <rect class="room" x="36" y="64" width="828" height="1188" rx="2"/>
+  <rect class="room" x="48" y="70" width="904" height="1230" rx="3"/>
 
   <!-- VIP -->
   <g id="zone-vip">
-    <rect class="zone vip" x="128" y="84" width="292" height="188"/>
-    <rect class="zone vip" x="420" y="84" width="208" height="188"/>
-    <circle class="tbl" cx="274" cy="178" r="34"/>
-    <circle class="tbl" cx="524" cy="178" r="28"/>
-    <text class="zl" x="274" y="118">VIP 1</text>
-    <text class="zs" x="274" y="136">2 этаж · до 10 гостей</text>
-    <text class="zl" x="524" y="118">VIP 2</text>
-    <text class="zs" x="524" y="136">2 этаж · до 8 гостей</text>
+    <rect class="zone vip" x="150" y="92" width="320" height="200"/>
+    <rect class="zone vip" x="470" y="92" width="236" height="200"/>
+    <circle class="tbl" cx="310" cy="210" r="34"/>
+    <circle class="tbl" cx="588" cy="210" r="28"/>
+    <text class="zl" x="310" y="128">VIP 1</text>
+    <text class="zs" x="310" y="148">2 этаж · до 10 гостей</text>
+    <text class="zl" x="588" y="128">VIP 2</text>
+    <text class="zs" x="588" y="148">2 этаж · до 8 гостей</text>
   </g>
 
-  <!-- Бар -->
+  <!-- Бар — стойка с выступом справа, как на эскизе -->
   <g id="zone-bar">
-    <rect class="zone bar" x="210" y="258" width="268" height="52" rx="1"/>
-    <text class="zl" x="344" y="292">БАР</text>
+    <path class="bar" d="M 290,278 H 640 V 368 H 575 V 326 H 290 Z"/>
+    <text class="zl" x="430" y="312">БАР</text>
   </g>
 
-  <!-- Сцена и танцпол -->
+  <text class="zs" x="200" y="430">1 этаж</text>
+
+  <!-- Сцена -->
   <g id="zone-stage">
-    <rect class="zone stage" x="688" y="410" width="154" height="404"/>
-    <text class="zl" x="765" y="600">Сцена</text>
+    <rect class="zone stage" x="742" y="430" width="188" height="520"/>
+    <text class="zl" x="836" y="670">Сцена</text>
+    <text class="zs" x="836" y="694">1 этаж</text>
   </g>
+
+  <!-- Танцпол -->
   <g id="zone-dance">
-    <rect class="zone dance" x="468" y="428" width="220" height="368"/>
-    <text class="zl" x="578" y="600">Танцпол</text>
-    <text class="zs" x="578" y="622">1 этаж</text>
+    <rect class="zone dance" x="456" y="500" width="286" height="580"/>
+    <text class="zl" x="600" y="760">Танцпол</text>
   </g>
 
-  <!-- Разделитель уровней -->
-  <line class="div" x1="48" y1="520" x2="468" y2="520"/>
+  <!-- Обеденная зона и ниша стола 7 — стены как на эскизе -->
+  <path class="dining" d="M 62,498 H 456 V 1110 H 62 Z"/>
+  <path class="alcove" d="M 300,1110 H 456 V 1268 H 300 Z"/>
+  <path class="wall" d="M 62,498 H 456 V 1110 H 530"/>
+  <path class="wall" d="M 62,1110 H 300 V 1268 H 530"/>
 
-  <text class="muted" x="250" y="400" text-anchor="middle">свободная зона — столы сняты</text>
+  <!-- ===== СТОЛЫ ===== -->
 
-  <!-- 2 этаж, нижняя зона -->
-  <g id="zone-floor2">
-    <path class="floor2" d="M48 1088 H340 V1028 H640 V1240 H48 Z"/>
-    <text class="zs" x="190" y="1222">2 этаж</text>
-  </g>
-
-  <!-- ===== СТОЛЫ (оставшиеся) ===== -->
-
-  <!-- Стол 16 — банкет, 6 мест -->
-  <g id="table-16" transform="translate(150,630)">
-    <rect class="tbl" x="-26" y="-38" width="52" height="76" rx="3"/>
-    <text class="tn" x="0" y="6">16</text>
-    <g transform="translate(0,-66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(50,22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-    <g transform="translate(-50,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
-    <g transform="translate(-18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
-    <g transform="translate(18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
-    <g transform="translate(50,-22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
-  </g>
-
-  <!-- Стол 17 — банкет, 6 мест -->
-  <g id="table-17" transform="translate(150,805)">
-    <rect class="tbl" x="-26" y="-38" width="52" height="76" rx="3"/>
-    <text class="tn" x="0" y="6">17</text>
-    <g transform="translate(0,-66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(50,22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-    <g transform="translate(-50,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
-    <g transform="translate(-18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
-    <g transform="translate(18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
-    <g transform="translate(50,-22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
-  </g>
-
-  <!-- Стол 18 — банкет, 6 мест -->
-  <g id="table-18" transform="translate(150,980)">
-    <rect class="tbl" x="-26" y="-38" width="52" height="76" rx="3"/>
-    <text class="tn" x="0" y="6">18</text>
-    <g transform="translate(0,-66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(50,22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-    <g transform="translate(-50,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
-    <g transform="translate(-18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
-    <g transform="translate(18,66)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
-    <g transform="translate(50,-22)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
-  </g>
-
-  <!-- Столы 15–12 — 2 места, ромб -->
-  <g id="table-15" transform="translate(365,588)">
-    <g transform="rotate(45)"><rect class="tbl" x="-20" y="-20" width="40" height="40" rx="3"/></g>
-    <text class="tn" x="0" y="6">15</text>
-    <g transform="translate(0,-40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(0,40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-  </g>
-  <g id="table-14" transform="translate(365,700)">
-    <g transform="rotate(45)"><rect class="tbl" x="-20" y="-20" width="40" height="40" rx="3"/></g>
-    <text class="tn" x="0" y="6">14</text>
-    <g transform="translate(0,-40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(0,40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-  </g>
-  <g id="table-13" transform="translate(365,825)">
-    <g transform="rotate(45)"><rect class="tbl" x="-20" y="-20" width="40" height="40" rx="3"/></g>
-    <text class="tn" x="0" y="6">13</text>
-    <g transform="translate(0,-40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(0,40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-  </g>
-  <g id="table-12" transform="translate(365,950)">
-    <g transform="rotate(45)"><rect class="tbl" x="-20" y="-20" width="40" height="40" rx="3"/></g>
-    <text class="tn" x="0" y="6">12</text>
-    <g transform="translate(0,-40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(0,40)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-  </g>
-
-  <!-- Стол 9 — круглый, 4 места -->
-  <g id="table-9" transform="translate(575,860)">
+  <!-- Стол 8 — круглый, 4 места, у бара -->
+  <g id="table-8" transform="translate(655,445)">
     <circle class="tbl" cx="0" cy="0" r="26"/>
-    <text class="tn" x="0" y="6">9</text>
-    <g transform="translate(-40,8)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(0,-42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
-    <g transform="translate(40,8)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
-    <g transform="translate(0,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+    <text class="tn" x="0" y="7">8</text>
+    <g transform="translate(0,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(44,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(0,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(-44,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
   </g>
 
-  <!-- Стол 11 — 2 места -->
-  <g id="table-11" transform="translate(520,1135)">
-    <g transform="rotate(45)"><rect class="tbl" x="-20" y="-20" width="40" height="40" rx="3"/></g>
-    <text class="tn" x="0" y="6">11</text>
-    <g transform="translate(-36,28)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
-    <g transform="translate(36,28)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+  <!-- Стол 4 — прямоугольный, 6 мест, у угла танцпола -->
+  <g id="table-4" transform="translate(340,575)">
+    <rect class="tbl" x="-52" y="-22" width="104" height="44" rx="4"/>
+    <text class="tn" x="0" y="7">4</text>
+    <g transform="translate(-22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(68,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+    <g transform="translate(-22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
+    <g transform="translate(-68,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
+  </g>
+
+  <!-- Стол 3 — 6 мест, мягкая форма -->
+  <g id="table-3" transform="translate(175,730)">
+    <rect class="tbl" x="-56" y="-24" width="112" height="48" rx="14"/>
+    <text class="tn" x="0" y="7">3</text>
+    <g transform="translate(-22,-48)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(22,-48)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(72,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(22,48)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+    <g transform="translate(-22,48)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
+    <g transform="translate(-72,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
+  </g>
+
+  <!-- Стол 2 — банкет, 6 мест -->
+  <g id="table-2" transform="translate(175,880)">
+    <rect class="tbl" x="-58" y="-22" width="116" height="44" rx="4"/>
+    <text class="tn" x="0" y="7">2</text>
+    <g transform="translate(-22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(74,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+    <g transform="translate(-22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
+    <g transform="translate(-74,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
+  </g>
+
+  <!-- Стол 1 — банкет, 6 мест -->
+  <g id="table-1" transform="translate(175,1030)">
+    <rect class="tbl" x="-58" y="-22" width="116" height="44" rx="4"/>
+    <text class="tn" x="0" y="7">1</text>
+    <g transform="translate(-22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(22,-44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(74,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+    <g transform="translate(-22,44)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">5</text></g>
+    <g transform="translate(-74,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">6</text></g>
+  </g>
+
+  <!-- Стол 5 — круглый, 4 места, у танцпола -->
+  <g id="table-5" transform="translate(382,730)">
+    <circle class="tbl" cx="0" cy="0" r="24"/>
+    <text class="tn" x="0" y="7">5</text>
+    <g transform="translate(0,-42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(42,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(0,42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(-42,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+  </g>
+
+  <!-- Стол 6 — круглый, 4 места, у танцпола -->
+  <g id="table-6" transform="translate(382,910)">
+    <circle class="tbl" cx="0" cy="0" r="24"/>
+    <text class="tn" x="0" y="7">6</text>
+    <g transform="translate(0,-42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(42,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
+    <g transform="translate(0,42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">3</text></g>
+    <g transform="translate(-42,0)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">4</text></g>
+  </g>
+
+  <!-- Стол 7 — 2 места, в нише -->
+  <g id="table-7" transform="translate(378,1190)">
+    <circle class="tbl" cx="0" cy="0" r="22"/>
+    <text class="tn" x="0" y="7">7</text>
+    <g transform="translate(-40,8)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">1</text></g>
+    <g transform="translate(8,42)"><rect class="seat" x="-13" y="-13" width="26" height="26" rx="5"/><text class="sn" x="0" y="5">2</text></g>
   </g>
 
   <!-- Легенда -->
-  <g id="legend" transform="translate(48,1268)">
-    <text class="note" x="0" y="0">Остались: VIP 1 (10), VIP 2 (8), столы 9 (4), 11–15 (по 2), 16–18 (по 6).</text>
-    <text class="muted" x="0" y="18">Удалены все столы, зачёркнутые на фото (у бара и у края танцпола, включая стол 10).</text>
-    <text class="muted" x="0" y="36">Редактирование: откройте SVG в Figma, Adobe Illustrator или Inkscape. Каждый стол — отдельная группа.</text>
+  <g id="legend" transform="translate(62,1320)">
+    <text class="note" x="0" y="0">Столы 1–4 — по 6 мест · столы 5, 6, 8 — по 4 места · стол 7 — 2 места · VIP 1 — 10 · VIP 2 — 8</text>
+    <text class="muted" x="0" y="20">Всего мест: 56. Файл SVG — каждый стол отдельная группа (table-1 … table-8), удобно двигать и править.</text>
   </g>
 </svg>
